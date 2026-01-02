@@ -1,0 +1,15 @@
+<!-- 14. Form Validation -->
+<form onsubmit="return check()">
+<input type="text" id="name">
+<input type="submit">
+</form>
+
+<script>
+function check(){
+let n = document.getElementById("name").value;
+if(n==""){
+alert("Name required");
+return false;
+}
+}
+</script>
